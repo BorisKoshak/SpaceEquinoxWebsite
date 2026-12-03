@@ -1,6 +1,6 @@
 import { createServer } from 'http';
 import { requestData, close} from './DataBase.js';
-const PORT = 3000;
+const PORT = process.env.PORT || 3000;
 
 const server = createServer((req, res) => {
     res.setHeader('Access-Control-Allow-Origin', '*');
